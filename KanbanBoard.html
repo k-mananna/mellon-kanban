@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban-Board</title>
+    <link rel="stylesheet" href="./kanban.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="kanban-heading-text">Kanban Board</h1>
+        <div class="search-header">
+            <input type="text" id="search-header-input" placeholder="Search task">
+            <button id="search-button">&#128269;</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="kanban-board-container">
+
+            <!-- To Do -->
+            <div class="kanban-board" id="todo" ondrop="drop(event, 'todo')" ondragover="allowDrop(event)">
+                <strong>To Do</strong>
+                <div class="task-container"></div>
+                <div class="task-button-block">
+                    <button class="task-button" onclick="addTask('todo')">Create new task</button>
+                </div>
+            </div>
+
+            <!-- In Progress -->
+            <div class="kanban-board" id="inprogress" ondrop="drop(event, 'inprogress')" ondragover="allowDrop(event)">
+                <strong>In Progress</strong>
+                <div class="task-container"></div>
+            </div>
+
+            <!-- Done -->
+            <div class="kanban-board" id="done" ondrop="drop(event,'done')" ondragover="allowDrop(event)">
+                <strong>Done</strong>
+                <div class="task-container"></div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="kanban.js"></script>
+</body>
+
+</html>

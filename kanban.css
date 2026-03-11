@@ -1,0 +1,153 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f3ee;
+    font-family: sans-serif;
+    color: #2c2c2c;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #cac0b0;
+    border-bottom: 0.1rem solid #e0d8d0;
+    gap: 1rem;
+}
+
+h1 {
+    font-size: 1.8rem;
+    background-color: #cac0b0;
+    color: #2c2c2c;
+    padding: 0.8rem 1.7rem;
+    border-radius: 0.5rem;
+}
+
+.search-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search-header input
+{
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.5rem;
+    border: none;
+}
+
+#search-button {
+    background-color: transparent;
+    color: #2c2c2c;
+    border: 0.1rem solid #a89888;
+    border-radius: 0.4rem;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+}
+
+/* MAIN BOARD */
+main {
+    background-color: #ede8e0;
+    border-radius: 0.5rem;
+    margin: 1rem 2rem;
+    padding: 2rem;
+}
+
+.kanban-board-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.kanban-board {
+    flex: 1;
+    max-width: 20rem;
+    min-height: 70vh;
+    padding: 0.4rem;
+    border-radius: 0.3rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.kanban-board strong {
+    display: block;
+    text-align: center;
+    padding: 0.5rem 0;
+    font-size: large;
+    border-bottom: 0.1rem solid rgba(0, 0, 0, 0.2)
+}
+.task {
+    background-color: #faf7f4;
+    color: #2c2c2c;
+    min-height: 2rem;
+    margin: 0.5rem;
+    border-radius: 0.5rem;
+    border: 0.1rem solid #d4cbc2;
+    padding: 0.5rem;
+    text-align: center;
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-dot {
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+}
+
+.task-button-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: auto;
+    padding: 0.3rem;
+}
+
+.task-button-block input {
+    width: 90%;
+    padding: 0.4rem;
+    border: 0.1rem solid #a89888;
+    border-radius: 0.3rem;
+    background-color: transparent;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.task-button {
+    display: block;
+    margin: auto;
+    border-radius: 0.5rem;
+    width: 90%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: transparent;
+    border: 0.1rem dashed #a89888;
+    color: #7a6a5a;
+}
+
+.delete-btn {
+    float: right;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #7a6a5a;
+    margin-left: auto;
+}
+
+/* COLUMN COLORS */
+#todo       { background-color: #e8e0c0; }
+#inprogress { background-color: #ddc99a; }
+#done       { background-color: #b8ccb0; }
